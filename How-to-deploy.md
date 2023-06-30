@@ -70,7 +70,7 @@ Open [http://localhost:3000](http://localhost:3000) to see it localy, or publish
 
 ### Prisma
 
-Prisma studio: this opens a graphical UI for database management (you can also use adminer if running db with docker compose).
+Prisma studio: this opens a graphical UI for database management.
 
 ```bash
 npx prisma studio
