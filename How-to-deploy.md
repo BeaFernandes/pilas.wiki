@@ -58,10 +58,16 @@ To run migrations:
 npx prisma migrate deploy
 ```
 
-To run server:
+To build application:
 
 ```bash
 yarn build
+```
+
+To run server:
+
+```bash
+yarn start
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to see it localy, or publish it!
