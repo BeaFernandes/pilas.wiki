@@ -1,4 +1,4 @@
-Welcome to pilas! We're glad you are interested to try it.
+To run this application, follow the steps bellow.
 
 ## How to deploy
 
