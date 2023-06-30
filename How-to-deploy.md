@@ -64,6 +64,9 @@ To run server:
 yarn build
 ```
 
+Open [http://localhost:3000](http://localhost:3000) to see it localy.
+Or publish it!
+
 ## Useful commands
 
 ### Prisma
