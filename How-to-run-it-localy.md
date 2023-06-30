@@ -26,7 +26,7 @@ corepack enable
 docker compose -f docker-compose.yml up -d
 ```
 
-**Tip:** database connection string can be found in `docker-compose-production.yml`, just add it to your `.env`.
+**Tip:** database connection string can be found in `docker-compose.yml`, just add it to your `.env`.
 
 ### Setup .env
 
